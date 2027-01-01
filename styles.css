@@ -194,6 +194,11 @@ p { text-wrap: pretty; }
 .produce-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
 .produce-card { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 4px; }
 .produce-image { aspect-ratio: 10 / 7; background: #c5c9ad; }
+.mangoes { overflow: hidden; }
+.mangoes img { object-position: 93% 63%; transform: scale(1.8); transform-origin: 93% 63%; }
+.image-pair { display: grid; min-height: 0; grid-template: minmax(0, 1fr) / 62fr 38fr; gap: 3px; background: #fff; }
+.image-pair img { min-width: 0; min-height: 0; }
+@media (min-width: 681px) { .milk { grid-template-columns: 38fr 62fr; } }
 .produce-info { padding: 24px 24px 28px; }
 .produce-info h3 { margin: 6px 0 8px; }
 .produce-info p, .destination-content p { font-size: 1rem; line-height: 1.55; color: var(--muted); }
@@ -305,6 +310,8 @@ p { text-wrap: pretty; }
   .produce-card { display: grid; grid-template-columns: 36% 1fr; min-height: 148px; }
   .produce-image { position: relative; aspect-ratio: auto; }
   .produce-image img { position: absolute; inset: 0; }
+  .image-pair { grid-template: 3fr 2fr / minmax(0, 1fr); }
+  .image-pair img { position: static; height: 0; min-height: 100%; }
   .produce-info { align-self: center; padding: 18px; }
   .produce-info h3 { margin: 4px 0; font-size: 1.375rem; }
   .availability-banner { flex-direction: column; align-items: stretch; padding: 24px 20px; }
