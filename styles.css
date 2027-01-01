@@ -198,6 +198,7 @@ p { text-wrap: pretty; }
 .mangoes img { object-position: 93% 63%; transform: scale(1.8); transform-origin: 93% 63%; }
 .image-pair { display: grid; min-height: 0; grid-template: minmax(0, 1fr) / 62fr 38fr; gap: 3px; background: #fff; }
 .image-pair img { min-width: 0; min-height: 0; }
+@media (min-width: 681px) { .milk { grid-template-columns: 38fr 62fr; } }
 .produce-info { padding: 24px 24px 28px; }
 .produce-info h3 { margin: 6px 0 8px; }
 .produce-info p, .destination-content p { font-size: 1rem; line-height: 1.55; color: var(--muted); }
