@@ -194,6 +194,8 @@ p { text-wrap: pretty; }
 .produce-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
 .produce-card { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 4px; }
 .produce-image { aspect-ratio: 10 / 7; background: #c5c9ad; }
+.mangoes { overflow: hidden; }
+.mangoes img { object-position: 93% 63%; transform: scale(1.8); transform-origin: 93% 63%; }
 .image-pair { display: grid; min-height: 0; grid-template: minmax(0, 1fr) / 62fr 38fr; gap: 3px; background: #fff; }
 .image-pair img { min-width: 0; min-height: 0; }
 .produce-info { padding: 24px 24px 28px; }
