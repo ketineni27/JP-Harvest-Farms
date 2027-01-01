@@ -8,7 +8,8 @@
   <title>JP Harvest Farms | From Our Farm to Your Family</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,8 +20,8 @@
         <span class="brand-mark">JP</span>
         <span class="brand-name">HARVEST FARMS<small>MANSANPALLY · VIKARABAD</small></span>
       </a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <nav class="main-nav" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span class="menu-icon" aria-hidden="true"></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="#produce">Our produce</a>
         <a href="#experience">The farm</a>
         <a href="#day-trip">Explore nearby</a>
@@ -31,14 +32,15 @@
 
   <main id="main">
     <section class="hero" id="top">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&amp;fit=crop&amp;q=75&amp;w=1600" srcset="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&amp;fit=crop&amp;q=75&amp;w=800 800w, https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&amp;fit=crop&amp;q=75&amp;w=1200 1200w, https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&amp;fit=crop&amp;q=75&amp;w=1600 1600w, https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&amp;fit=crop&amp;q=75&amp;w=2000 2000w" sizes="100vw" alt="" fetchpriority="high">
       <div class="hero-shade"></div>
       <div class="container hero-content">
         <p class="eyebrow light">A family farm near Vikarabad, Telangana</p>
         <h1>Escape the city.<br><em>Reconnect with the land.</em></h1>
         <p class="hero-copy">Come by the farm, explore what’s in season and take home fresh produce straight from our family’s fields and orchard.</p>
         <div class="hero-actions">
-          <a class="button button-gold" href="#visit">Plan a farm visit <span>↗</span></a>
-          <a class="text-link light-link" href="#produce">See what we grow <span>↓</span></a>
+          <a class="button button-gold" href="#visit">Plan a farm visit<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a>
+          <a class="text-link light-link" href="#produce">See what we grow<span class="arrow" aria-hidden="true">↓&#xFE0E;</span></a>
         </div>
         <div class="hero-note"><span class="note-dot"></span> Seasonal produce · Direct from the farm · Family-run</div>
       </div>
@@ -69,46 +71,46 @@
         </div>
         <div class="produce-grid">
           <article class="produce-card produce-mango">
-            <div class="produce-image"></div>
+            <div class="produce-image"><img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" width="800" height="560" alt="" loading="lazy" decoding="async"></div>
             <div class="produce-info"><span class="card-kicker">Seasonal favourite</span><h3>Mangoes</h3><p>From our family’s orchard, when the season is right.</p></div>
           </article>
           <article class="produce-card">
-            <div class="produce-image vegetables"></div>
+            <div class="produce-image vegetables"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" width="800" height="560" alt="" loading="lazy" decoding="async"></div>
             <div class="produce-info"><span class="card-kicker">Harvest dependent</span><h3>Fresh vegetables</h3><p>See what has been freshly picked from the farm.</p></div>
           </article>
           <article class="produce-card">
-            <div class="produce-image eggs"></div>
+            <div class="produce-image eggs"><img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" width="800" height="560" alt="" loading="lazy" decoding="async"></div>
             <div class="produce-info"><span class="card-kicker">Subject to availability</span><h3>Farm eggs</h3><p>Ask us about the eggs available during your visit.</p></div>
           </article>
           <article class="produce-card">
-            <div class="produce-image milk"></div>
+            <div class="produce-image milk"><img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.69&amp;fp-y=.6&amp;fp-z=2.2&amp;w=800&amp;h=560&amp;q=75" width="800" height="560" alt="" loading="lazy" decoding="async"></div>
             <div class="produce-info"><span class="card-kicker">Please enquire</span><h3>Fresh milk</h3><p>Check availability and collection details in advance.</p></div>
           </article>
           <article class="produce-card">
-            <div class="produce-image coconuts"></div>
+            <div class="produce-image coconuts"><img src="https://images.unsplash.com/photo-1659057106967-1144bfb2fe18?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.72&amp;w=800&amp;h=560&amp;q=75" width="800" height="560" alt="" loading="lazy" decoding="async"></div>
             <div class="produce-info"><span class="card-kicker">Seasonal</span><h3>Coconuts</h3><p>Availability may vary through the year.</p></div>
           </article>
           <article class="produce-card">
-            <div class="produce-image birds"></div>
+            <div class="produce-image birds"><img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" width="800" height="560" alt="" loading="lazy" decoding="async"></div>
             <div class="produce-info"><span class="card-kicker">Enquire before visiting</span><h3>Country birds</h3><p>Contact us in advance for current availability and details.</p></div>
           </article>
         </div>
         <div class="availability-banner">
-          <div><span class="availability-icon">✳</span><div><strong>Planning a visit?</strong><p>Check what’s available before you travel.</p></div></div>
-          <a class="button button-green" data-whatsapp href="#" target="_blank" rel="noopener">Ask on WhatsApp <span>↗</span></a>
+          <div><span class="availability-icon" aria-hidden="true">✳&#xFE0E;</span><div><strong>Planning a visit?</strong><p>Check what’s available before you travel.</p></div></div>
+          <a class="button button-green" data-whatsapp href="#" target="_blank" rel="noopener">Ask on WhatsApp<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a>
         </div>
       </div>
     </section>
 
     <section class="farm-story section-pad" id="experience">
       <div class="container story-grid">
-        <div class="story-image" role="img" aria-label="Sunlight falling across a green mango orchard"></div>
+        <div class="story-image"><img src="https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&amp;fit=crop&amp;w=1000&amp;h=1000&amp;q=75" width="1000" height="1000" alt="Two ripe mango halves, scored and ready to eat" loading="lazy" decoding="async"></div>
         <div class="story-copy">
           <p class="eyebrow light">Rooted in family</p>
           <h2>More than a farm.<br><em>A family’s passion.</em></h2>
           <p>JP Harvest Farms is built around a simple idea: share the goodness of our farm with the people who enjoy it. Mango cultivation is especially close to our family’s heart, thanks to Dad’s love for the orchard and the fruit it brings each season.</p>
           <p>We’re starting small, learning as we go and looking forward to welcoming visitors to our little corner of the Vikarabad countryside.</p>
-          <a class="text-link light-link" href="#visit">Come say hello <span>↗</span></a>
+          <a class="text-link light-link" href="#visit">Come say hello<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a>
         </div>
       </div>
     </section>
@@ -121,15 +123,16 @@
         </div>
         <div class="destination-grid">
           <article class="destination-card">
-            <div class="destination-image ananthagiri"></div>
-            <div class="destination-content"><span class="card-kicker">Nature & scenic views</span><h3>Ananthagiri Hills</h3><p>Take in the forested hills, fresh air and peaceful surroundings.</p><a href="https://www.google.com/maps/search/?api=1&query=Ananthagiri+Hills+Vikarabad+Telangana" target="_blank" rel="noopener" class="inline-link">Explore directions ↗</a></div>
+            <div class="destination-image ananthagiri"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ananthagiri_Hills.JPG/960px-Ananthagiri_Hills.JPG" width="960" height="636" alt="" loading="lazy" decoding="async"></div>
+            <div class="destination-content"><span class="card-kicker">Nature &amp; scenic views</span><h3>Ananthagiri Hills</h3><p>Take in the forested hills, fresh air and peaceful surroundings.</p><a href="https://www.google.com/maps/search/?api=1&query=Ananthagiri+Hills+Vikarabad+Telangana" target="_blank" rel="noopener" class="inline-link">Explore directions<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a></div>
           </article>
           <article class="destination-card">
-            <div class="destination-image kotpally"></div>
-            <div class="destination-content"><span class="card-kicker">Lake & countryside</span><h3>Kotpally Reservoir</h3><p>Enjoy the open landscape and reservoir views. Check activity availability locally.</p><a href="https://www.google.com/maps/search/?api=1&query=Kotpally+Reservoir+Vikarabad+Telangana" target="_blank" rel="noopener" class="inline-link">Explore directions ↗</a></div>
+            <div class="destination-image kotpally"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kayaking_Kotepally.jpg/960px-Kayaking_Kotepally.jpg" width="960" height="640" alt="" loading="lazy" decoding="async"></div>
+            <div class="destination-content"><span class="card-kicker">Lake &amp; countryside</span><h3>Kotpally Reservoir</h3><p>Enjoy the open landscape and reservoir views. Check activity availability locally.</p><a href="https://www.google.com/maps/search/?api=1&query=Kotpally+Reservoir+Vikarabad+Telangana" target="_blank" rel="noopener" class="inline-link">Explore directions<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a></div>
           </article>
         </div>
         <p class="route-note">Suggested idea: explore the hills, stop by the farm for seasonal produce, then continue to the reservoir. The best order depends on your route and the day’s conditions.</p>
+        <p class="photo-credit">Photos, cropped: <a href="https://commons.wikimedia.org/wiki/File:Ananthagiri_Hills.JPG">Ananthagiri Hills</a> by Praveen120 (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) and <a href="https://commons.wikimedia.org/wiki/File:Kayaking_Kotepally.jpg">Kayaking Kotepally</a> by Kotpally (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), via Wikimedia Commons.</p>
       </div>
     </section>
 
@@ -140,10 +143,9 @@
           <h2>Make the farm<br><em>part of your day.</em></h2>
           <p>We’re in Mansanpally, near Darur, in the Vikarabad area of Telangana. Please contact us before travelling to confirm produce availability and arrange your visit.</p>
           <div class="visit-actions">
-            <a class="button button-gold" data-whatsapp href="#" target="_blank" rel="noopener">WhatsApp to enquire ↗</a>
-            <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&query=Mansanpally+Darur+Vikarabad+Telangana" target="_blank" rel="noopener">Find the area on Maps ↗</a>
+            <a class="button button-gold" data-whatsapp href="#" target="_blank" rel="noopener">WhatsApp to enquire<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a>
+            <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=17.3075872%2C77.7091306" target="_blank" rel="noopener">Get directions<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a>
           </div>
-          <p class="small-note">The map link points to the locality, not a verified farm entrance pin. We’ll add the exact location once confirmed.</p>
         </div>
         <div class="visit-card">
           <span class="visit-card-mark">JP</span>
@@ -161,7 +163,7 @@
     <div class="container footer-main">
       <a class="brand footer-brand" href="#top"><span class="brand-mark">JP</span><span class="brand-name">HARVEST FARMS<small>MANSANPALLY · VIKARABAD</small></span></a>
       <p>From our farm to your family.</p>
-      <a href="#top" class="back-top">Back to top ↑</a>
+      <a href="#top" class="back-top">Back to top<span class="arrow" aria-hidden="true">↑&#xFE0E;</span></a>
     </div>
     <div class="container footer-bottom"><span>© <span id="year"></span> JP Harvest Farms</span><span>Family-grown in Telangana.</span></div>
   </footer>
